@@ -1,0 +1,1322 @@
+[
+  {
+    "officer": "Worshipful Master",
+    "type": "single_choice",
+    "question": "Why is the Master called “Worshipful”?",
+    "answers": [
+      {
+        "text": "He is worshipped as a deity in the East",
+        "correct": false
+      },
+      {
+        "text": "It is an old English honorific, like calling a judge “Your Honor” or a mayor “Your Worship”",
+        "correct": true
+      },
+      {
+        "text": "It means he has served more than ten years in office",
+        "correct": false
+      },
+      {
+        "text": "It is a title used only after he becomes a Past Master",
+        "correct": false
+      }
+    ],
+    "explanation": "The Token Tuesday poster explains that “Worshipful” denotes respect for the office and the wisdom required to fill it, not worship of the man."
+  },
+  {
+    "officer": "Worshipful Master",
+    "type": "single_choice",
+    "question": "In most Masonic lodges, how long does a Worshipful Master typically serve before returning to the “level” of the other members?",
+    "answers": [
+      {
+        "text": "For life, or until he resigns",
+        "correct": false
+      },
+      {
+        "text": "One or two years",
+        "correct": true
+      },
+      {
+        "text": "A fixed term of five years",
+        "correct": false
+      },
+      {
+        "text": "Only for a single meeting",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 1 notes that the beauty of the Master in the East is that the term is temporary — usually one or two years — a lesson in humble leadership."
+  },
+  {
+    "officer": "Worshipful Master",
+    "type": "multi_choice",
+    "question": "Inside the Lodge, the Token Tuesday series describes the Worshipful Master as a combination of which roles? Select all that apply.",
+    "answers": [
+      {
+        "text": "A chief executive officer",
+        "correct": true
+      },
+      {
+        "text": "A traditional schoolmaster",
+        "correct": true
+      },
+      {
+        "text": "A spiritual guide",
+        "correct": true
+      },
+      {
+        "text": "The Lodge Treasurer",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 1 says that inside the Lodge the Master acts as a combination of a CEO, a traditional schoolmaster, and a spiritual guide."
+  },
+  {
+    "officer": "Worshipful Master",
+    "type": "single_choice",
+    "question": "According to “To Lead is to Serve,” what is the difference between authority and leadership?",
+    "answers": [
+      {
+        "text": "They are the same thing: the Master’s gavel gives both",
+        "correct": false
+      },
+      {
+        "text": "Authority may compel obedience, but leadership inspires cooperation",
+        "correct": true
+      },
+      {
+        "text": "Leadership is for the Wardens; only the Master has authority",
+        "correct": false
+      },
+      {
+        "text": "Authority is used outside the Lodge; leadership is used only inside it",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide warns that the gavel is a symbol of responsibility, not a weapon. A wise Master leads with firmness, fairness, courtesy, and Brotherly Love."
+  },
+  {
+    "officer": "Worshipful Master",
+    "type": "single_choice",
+    "question": "When a Worshipful Master delegates a task, what does he still keep?",
+    "answers": [
+      {
+        "text": "Nothing — once delegated, the task is no longer his concern",
+        "correct": false
+      },
+      {
+        "text": "Accountability for the outcome",
+        "correct": true
+      },
+      {
+        "text": "The right to take all the credit",
+        "correct": false
+      },
+      {
+        "text": "The Treasurer’s cheque book",
+        "correct": false
+      }
+    ],
+    "explanation": "One principle of effective delegation in episode 2 is: delegate authority, not responsibility. You may assign a task, but you remain accountable for the outcome."
+  },
+  {
+    "officer": "Senior Warden",
+    "type": "single_choice",
+    "question": "In the symbolic structure of the Lodge, the Senior Warden stands in the West as the pillar of:",
+    "answers": [
+      {
+        "text": "Wisdom",
+        "correct": false
+      },
+      {
+        "text": "Beauty",
+        "correct": false
+      },
+      {
+        "text": "Strength",
+        "correct": true
+      },
+      {
+        "text": "Silence",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 3 places the Senior Warden in the West as the pillar of Strength, supporting the Worshipful Master."
+  },
+  {
+    "officer": "Senior Warden",
+    "type": "single_choice",
+    "question": "How should the Senior Warden regard his relationship to the Worshipful Master?",
+    "answers": [
+      {
+        "text": "As a rival preparing to take over as soon as possible",
+        "correct": false
+      },
+      {
+        "text": "As the Master’s strongest pillar of support, not a competitor",
+        "correct": true
+      },
+      {
+        "text": "As an independent officer who need not follow the Master’s plans",
+        "correct": false
+      },
+      {
+        "text": "As someone who should correct the Master publicly when they disagree",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide is clear: leadership is not competition. Counsel should be offered privately and respectfully; harmony must prevail over ego."
+  },
+  {
+    "officer": "Senior Warden",
+    "type": "multi_choice",
+    "question": "Which of the following are duties or expectations of the Senior Warden in the Token Tuesday guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "Assist the Master in opening and closing the Lodge",
+        "correct": true
+      },
+      {
+        "text": "See that the crafts receive any wages due, so none go away dissatisfied",
+        "correct": true
+      },
+      {
+        "text": "Take charge of all Lodge bank accounts",
+        "correct": false
+      },
+      {
+        "text": "Mentor younger brethren and check on absent members",
+        "correct": true
+      }
+    ],
+    "explanation": "The Senior Warden assists in opening and closing, looks after the crafts so none leave dissatisfied, and helps strengthen the brethren. Lodge finances belong to the Treasurer."
+  },
+  {
+    "officer": "Senior Warden",
+    "type": "single_choice",
+    "question": "The guide warns that the Oriental Chair is best understood as:",
+    "answers": [
+      {
+        "text": "A throne of privilege earned by reaching the West",
+        "correct": false
+      },
+      {
+        "text": "A seat of accountability and sacrifice",
+        "correct": true
+      },
+      {
+        "text": "A lifetime appointment once a Brother has been Senior Warden",
+        "correct": false
+      },
+      {
+        "text": "A ceremonial chair with no real responsibility",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 3 says never to seek the East merely for title. He who desires leadership must first learn service."
+  },
+  {
+    "officer": "Junior Warden",
+    "type": "single_choice",
+    "question": "Among the three principal officers, the Junior Warden represents:",
+    "answers": [
+      {
+        "text": "Wisdom",
+        "correct": false
+      },
+      {
+        "text": "Strength",
+        "correct": false
+      },
+      {
+        "text": "Beauty",
+        "correct": true
+      },
+      {
+        "text": "Charity",
+        "correct": false
+      }
+    ],
+    "explanation": "The Master represents Wisdom, the Senior Warden Strength, and the Junior Warden Beauty — meaning harmony, grace, peace, and balance, not physical appearance."
+  },
+  {
+    "officer": "Junior Warden",
+    "type": "single_choice",
+    "question": "The Junior Warden’s station is in the:",
+    "answers": [
+      {
+        "text": "East, with the rising sun",
+        "correct": false
+      },
+      {
+        "text": "West, at the close of the day",
+        "correct": false
+      },
+      {
+        "text": "South, where the sun reaches its meridian height",
+        "correct": true
+      },
+      {
+        "text": "North, the place of darkness",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 4 places the Junior Warden in the South, a symbol of maturity, energy, and measured judgment."
+  },
+  {
+    "officer": "Junior Warden",
+    "type": "multi_choice",
+    "question": "What does “guarding the Craft at refreshment” include, according to the guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "Calling the crafts from labor to refreshment, and from refreshment to labor, at the Master’s will",
+        "correct": true
+      },
+      {
+        "text": "Preserving dignity during fellowship and promoting moderation",
+        "correct": true
+      },
+      {
+        "text": "Taking over the Secretary’s minutes during dinner",
+        "correct": false
+      },
+      {
+        "text": "Discouraging gossip, conflict, and divisions among the brethren",
+        "correct": true
+      }
+    ],
+    "explanation": "The Junior Warden oversees refreshment so fellowship never descends into excess. The spirit of the Lodge is often revealed at refreshment, not only during formal work."
+  },
+  {
+    "officer": "Junior Warden",
+    "type": "single_choice",
+    "question": "In this series, temperance for a Junior Warden means:",
+    "answers": [
+      {
+        "text": "Only moderation in food and drink",
+        "correct": false
+      },
+      {
+        "text": "Moderation in food and drink, and also in speech, anger, ego, criticism, and ambition",
+        "correct": true
+      },
+      {
+        "text": "Never attending festive boards",
+        "correct": false
+      },
+      {
+        "text": "Letting every social event run without any guidance",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 4 widens temperance beyond the table. A calm Junior Warden strengthens the entire Lodge, and a Brother who cannot govern himself at refreshment will struggle to govern a Lodge in labor."
+  },
+  {
+    "officer": "Treasurer",
+    "type": "single_choice",
+    "question": "What is the Treasurer’s jewel, as described in the guide?",
+    "answers": [
+      {
+        "text": "The quill",
+        "correct": false
+      },
+      {
+        "text": "Two crossed swords",
+        "correct": false
+      },
+      {
+        "text": "The key, also described as the crossed keys",
+        "correct": true
+      },
+      {
+        "text": "The gavel",
+        "correct": false
+      }
+    ],
+    "explanation": "The key (or crossed keys) symbolizes custody, trust, and control of the Lodge’s “treasure chest.” The Secretary’s jewel is the quill; the Inner Guard’s is two crossed swords."
+  },
+  {
+    "officer": "Treasurer",
+    "type": "single_choice",
+    "question": "From whom does the Treasurer receive the Lodge’s monies?",
+    "answers": [
+      {
+        "text": "Directly from every member, never through another officer",
+        "correct": false
+      },
+      {
+        "text": "The Secretary",
+        "correct": true
+      },
+      {
+        "text": "Grand Lodge only",
+        "correct": false
+      },
+      {
+        "text": "The Junior Warden, after refreshment",
+        "correct": false
+      }
+    ],
+    "explanation": "The Treasurer receives all monies from the Secretary. The Secretary records dues and other receipts, then turns the funds over and takes the Treasurer’s receipt."
+  },
+  {
+    "officer": "Treasurer",
+    "type": "multi_choice",
+    "question": "Which statements about Lodge funds are true in the Token Tuesday guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "The funds belong to the Lodge, not to any individual officer or member",
+        "correct": true
+      },
+      {
+        "text": "Money may be paid out only by order of the Worshipful Master and with the consent of the Lodge",
+        "correct": true
+      },
+      {
+        "text": "The Treasurer should welcome audits and reviews",
+        "correct": true
+      },
+      {
+        "text": "The Treasurer may spend funds at his own discretion if the cause is charitable",
+        "correct": false
+      }
+    ],
+    "explanation": "Stewardship is both a moral and an administrative duty. Accountability, including the Audit Committee, protects the Treasurer as much as it protects the Lodge."
+  },
+  {
+    "officer": "Treasurer",
+    "type": "single_choice",
+    "question": "According to the guide, the Treasurer’s greatest asset is:",
+    "answers": [
+      {
+        "text": "The size of the Lodge bank balance",
+        "correct": false
+      },
+      {
+        "text": "A background in professional accounting",
+        "correct": false
+      },
+      {
+        "text": "The confidence and trust of the brethren",
+        "correct": true
+      },
+      {
+        "text": "The authority to overrule the Master on spending",
+        "correct": false
+      }
+    ],
+    "explanation": "The closing line of episode 13: “The Treasurer safeguards the material resources of the Lodge, but his greatest asset is the confidence and trust of the Brethren.”"
+  },
+  {
+    "officer": "Secretary",
+    "type": "single_choice",
+    "question": "If the Worshipful Master is the “head” of the Lodge, the Token Tuesday guide calls the Secretary the:",
+    "answers": [
+      {
+        "text": "Hands",
+        "correct": false
+      },
+      {
+        "text": "Heart",
+        "correct": true
+      },
+      {
+        "text": "Voice of the Tyler",
+        "correct": false
+      },
+      {
+        "text": "Pillar of Beauty",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 14 uses that image and also calls the Secretary the backbone of Lodge administration."
+  },
+  {
+    "officer": "Secretary",
+    "type": "single_choice",
+    "question": "What is the Secretary’s jewel?",
+    "answers": [
+      {
+        "text": "The key",
+        "correct": false
+      },
+      {
+        "text": "The quill, representing the pen",
+        "correct": true
+      },
+      {
+        "text": "Two crossed swords",
+        "correct": false
+      },
+      {
+        "text": "The square",
+        "correct": false
+      }
+    ],
+    "explanation": "The quill represents the pen that records the work, decisions, and legacy of the Lodge."
+  },
+  {
+    "officer": "Secretary",
+    "type": "single_choice",
+    "question": "When should annual returns be submitted to Grand Lodge, according to the guide?",
+    "answers": [
+      {
+        "text": "Whenever the Secretary has a free evening",
+        "correct": false
+      },
+      {
+        "text": "Immediately after 31 December each year, and no later than one month before the Annual Meeting",
+        "correct": true
+      },
+      {
+        "text": "Only once every three years",
+        "correct": false
+      },
+      {
+        "text": "On the same night as the festive board",
+        "correct": false
+      }
+    ],
+    "explanation": "This timing is spelled out in the Secretary’s list of duties in episode 14."
+  },
+  {
+    "officer": "Secretary",
+    "type": "multi_choice",
+    "question": "Which of the following are duties of the Secretary in the guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "Record proceedings and keep accurate minutes",
+        "correct": true
+      },
+      {
+        "text": "Receive monies due the Lodge and turn them over to the Treasurer, taking a receipt",
+        "correct": true
+      },
+      {
+        "text": "Pay Lodge bills on his own authority",
+        "correct": false
+      },
+      {
+        "text": "Hold the Lodge seal in trust and issue demits by order of the Master",
+        "correct": true
+      }
+    ],
+    "explanation": "The Secretary receives money and turns it over to the Treasurer; he does not pay bills on his own. Paying out funds is the Treasurer’s duty, and only by the Master’s order and the Lodge’s consent."
+  },
+  {
+    "officer": "Secretary",
+    "type": "single_choice",
+    "question": "What should Lodge minutes record?",
+    "answers": [
+      {
+        "text": "A word-for-word transcript of every discussion",
+        "correct": false
+      },
+      {
+        "text": "Actions taken, in a concise, complete, accurate, and objective way",
+        "correct": true
+      },
+      {
+        "text": "Only the names of those who arrived late",
+        "correct": false
+      },
+      {
+        "text": "The Secretary’s personal opinions about the debate",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 14 stresses that future generations may rely on the minutes as history. Record what was decided, not every remark."
+  },
+  {
+    "officer": "Chaplain",
+    "type": "single_choice",
+    "question": "The Chaplain’s distinctive role in the Lodge is to be:",
+    "answers": [
+      {
+        "text": "The officer who governs the Lodge in the Master’s absence",
+        "correct": false
+      },
+      {
+        "text": "The spiritual voice of the brethren, not a governor of the Lodge or its finances",
+        "correct": true
+      },
+      {
+        "text": "The director of all ceremonial processions",
+        "correct": false
+      },
+      {
+        "text": "The officer who collects dues at the door",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 12 is clear: the Chaplain does not govern the Lodge, direct its ceremonies, or oversee its finances. He is the spiritual conscience of the Lodge."
+  },
+  {
+    "officer": "Chaplain",
+    "type": "single_choice",
+    "question": "How should a Lodge Chaplain approach prayer, given that Freemasonry welcomes men of various faiths?",
+    "answers": [
+      {
+        "text": "Promote the Chaplain’s own denomination so others can learn it",
+        "correct": false
+      },
+      {
+        "text": "Offer prayers that unite rather than divide, emphasizing universal virtues",
+        "correct": true
+      },
+      {
+        "text": "Avoid prayer altogether to prevent disagreement",
+        "correct": false
+      },
+      {
+        "text": "Use only lengthy, theatrical language",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide asks the Chaplain to emphasize virtues such as faith, hope, charity, gratitude, justice, mercy, and brotherly love, and to avoid sectarian expressions."
+  },
+  {
+    "officer": "Chaplain",
+    "type": "multi_choice",
+    "question": "Which responsibilities of the Chaplain extend beyond the Lodge room? Select all that apply.",
+    "answers": [
+      {
+        "text": "Visit sick brethren",
+        "correct": true
+      },
+      {
+        "text": "Comfort widows and families, and support those in bereavement",
+        "correct": true
+      },
+      {
+        "text": "Encourage distressed members and offer words of hope",
+        "correct": true
+      },
+      {
+        "text": "Audit the Treasurer’s books",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide says Masonic charity is not merely financial assistance, but also kindness, compassion, and presence. The Chaplain should be among the first to offer that care."
+  },
+  {
+    "officer": "Chaplain",
+    "type": "single_choice",
+    "question": "Where does the Chaplain stand, symbolically, in the Lodge?",
+    "answers": [
+      {
+        "text": "Outside the door with the Tyler",
+        "correct": false
+      },
+      {
+        "text": "In the West beside the Senior Warden",
+        "correct": false
+      },
+      {
+        "text": "Near the altar, the spiritual center of the Lodge",
+        "correct": true
+      },
+      {
+        "text": "In the South, calling the Lodge to refreshment",
+        "correct": false
+      }
+    ],
+    "explanation": "His place near the altar reminds the brethren that human wisdom is limited and that true guidance ultimately comes from God."
+  },
+  {
+    "officer": "Senior Deacon",
+    "type": "multi_choice",
+    "question": "The Senior Deacon is traditionally described as which of the following? Select all that apply.",
+    "answers": [
+      {
+        "text": "Messenger of the Worshipful Master",
+        "correct": true
+      },
+      {
+        "text": "Conductor of candidates",
+        "correct": true
+      },
+      {
+        "text": "Guardian of the outer door",
+        "correct": false
+      },
+      {
+        "text": "A custodian of order and movement within the Lodge",
+        "correct": true
+      }
+    ],
+    "explanation": "The Tyler and Inner Guard look after the doors. The Senior Deacon is the Master’s messenger, guides candidates, and helps keep movement in the room orderly."
+  },
+  {
+    "officer": "Senior Deacon",
+    "type": "single_choice",
+    "question": "Why do candidates often remember the Senior Deacon more vividly than anyone else?",
+    "answers": [
+      {
+        "text": "Because he sits in the East",
+        "correct": false
+      },
+      {
+        "text": "Because he personally guides them",
+        "correct": true
+      },
+      {
+        "text": "Because he writes the minutes of their initiation",
+        "correct": false
+      },
+      {
+        "text": "Because he collects their fees",
+        "correct": false
+      }
+    ],
+    "explanation": "First impressions of Masonry are greatly influenced by his conduct. A careless Senior Deacon creates confusion; a compassionate one creates inspiration. Every candidate is a future Brother."
+  },
+  {
+    "officer": "Senior Deacon",
+    "type": "single_choice",
+    "question": "Who should the Senior Deacon especially mentor and assist?",
+    "answers": [
+      {
+        "text": "The Treasurer",
+        "correct": false
+      },
+      {
+        "text": "The Junior Deacon",
+        "correct": true
+      },
+      {
+        "text": "The Grand Master",
+        "correct": false
+      },
+      {
+        "text": "The Audit Committee",
+        "correct": false
+      }
+    ],
+    "explanation": "A strong partnership between the Deacons contributes greatly to the harmony and efficiency of Lodge operations. Leadership is guidance through example, not domination."
+  },
+  {
+    "officer": "Senior Deacon",
+    "type": "single_choice",
+    "question": "When should an excellent Senior Deacon arrive?",
+    "answers": [
+      {
+        "text": "Just as the gavel sounds, to stay humble",
+        "correct": false
+      },
+      {
+        "text": "Early, so the room, work, officers, and (if needed) candidates can be prepared",
+        "correct": true
+      },
+      {
+        "text": "Only if degree work is planned",
+        "correct": false
+      },
+      {
+        "text": "After refreshment, when the floor work begins",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 7 warns that carelessness before opening often produces confusion later. Preparation prevents disorder."
+  },
+  {
+    "officer": "Junior Deacon",
+    "type": "single_choice",
+    "question": "The Junior Deacon is described as a vital link between:",
+    "answers": [
+      {
+        "text": "The Treasurer and the Audit Committee",
+        "correct": false
+      },
+      {
+        "text": "The Worshipful Master, the Senior Warden, the Tyler, and the brethren",
+        "correct": true
+      },
+      {
+        "text": "Grand Lodge and the local newspaper",
+        "correct": false
+      },
+      {
+        "text": "The Chaplain and the festive board",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 8 places the Junior Deacon at that crossroads of communication, admission, and order."
+  },
+  {
+    "officer": "Junior Deacon",
+    "type": "single_choice",
+    "question": "The guide often describes the Junior Deacon as the Lodge’s:",
+    "answers": [
+      {
+        "text": "“Silent treasurer”",
+        "correct": false
+      },
+      {
+        "text": "“Moving officer”",
+        "correct": true
+      },
+      {
+        "text": "“Master of refreshment”",
+        "correct": false
+      },
+      {
+        "text": "“Outer sentinel”",
+        "correct": false
+      }
+    ],
+    "explanation": "His duties require precision, timing, composure, and awareness. Floor work is not mere walking — it is symbolic labor."
+  },
+  {
+    "officer": "Junior Deacon",
+    "type": "multi_choice",
+    "question": "What should a Junior Deacon do before the meeting begins? Select all that apply.",
+    "answers": [
+      {
+        "text": "Arrive before everyone else",
+        "correct": true
+      },
+      {
+        "text": "Coordinate with the Tyler and check that paraphernalia are prepared",
+        "correct": true
+      },
+      {
+        "text": "Wait to be told every step after the gavel sounds",
+        "correct": false
+      },
+      {
+        "text": "Know the evening’s agenda and prepare mentally",
+        "correct": true
+      }
+    ],
+    "explanation": "The office begins long before the gavel sounds. A Junior Deacon who comes late creates disorder before the Lodge even opens."
+  },
+  {
+    "officer": "Junior Deacon",
+    "type": "single_choice",
+    "question": "Which lesson does the Junior Deacon guide close with?",
+    "answers": [
+      {
+        "text": "The loudest officer is the most useful",
+        "correct": false
+      },
+      {
+        "text": "Before a man may govern others wisely, he must first learn to govern himself",
+        "correct": true
+      },
+      {
+        "text": "The Junior Deacon should never work with the Senior Deacon",
+        "correct": false
+      },
+      {
+        "text": "Punctuality is optional if the ritual is well memorized",
+        "correct": false
+      }
+    ],
+    "explanation": "Precision in small duties develops excellence in larger ones. Restraint, bearing, and self-government prepare a Brother for later leadership."
+  },
+  {
+    "officer": "Senior Steward",
+    "type": "single_choice",
+    "question": "How does the series describe the Senior Steward’s place in Lodge life?",
+    "answers": [
+      {
+        "text": "As an honorary title with no real work",
+        "correct": false
+      },
+      {
+        "text": "As one of the first active steps into Lodge leadership, where leadership begins with service",
+        "correct": true
+      },
+      {
+        "text": "As the officer who always sits in the East",
+        "correct": false
+      },
+      {
+        "text": "As a role that should be skipped on the way to becoming Master",
+        "correct": false
+      }
+    ],
+    "explanation": "Many distinguished Masons began as Stewards. The habits developed there often determine later success."
+  },
+  {
+    "officer": "Senior Steward",
+    "type": "multi_choice",
+    "question": "Which are principal duties of the Senior Steward in the guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "Help prepare the Lodge room and equipment before meetings",
+        "correct": true
+      },
+      {
+        "text": "Promote fellowship and hospitality, including welcoming visitors and assisting elderly brethren",
+        "correct": true
+      },
+      {
+        "text": "Keep the Lodge’s official minutes",
+        "correct": false
+      },
+      {
+        "text": "Be among the first willing workers at charitable and family events",
+        "correct": true
+      }
+    ],
+    "explanation": "Hospitality extends beyond serving meals. Many men return to Lodge because of the brotherly spirit they encounter, not only because of the formal work."
+  },
+  {
+    "officer": "Senior Steward",
+    "type": "single_choice",
+    "question": "When work needs doing, what question should a Senior Steward ask?",
+    "answers": [
+      {
+        "text": "“Why wasn’t I asked?”",
+        "correct": false
+      },
+      {
+        "text": "“How can I help?”",
+        "correct": true
+      },
+      {
+        "text": "“Is this beneath my office?”",
+        "correct": false
+      },
+      {
+        "text": "“Can the Junior Warden do it instead?”",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide is blunt: the question should never be “Why wasn’t I asked?” No duty is beneath a Mason."
+  },
+  {
+    "officer": "Senior Steward",
+    "type": "single_choice",
+    "question": "“He who serves the Craft faithfully in the smallest duty proves himself worthy of…”",
+    "answers": [
+      {
+        "text": "A shorter meeting",
+        "correct": false
+      },
+      {
+        "text": "The greatest trust",
+        "correct": true
+      },
+      {
+        "text": "Exemption from future offices",
+        "correct": false
+      },
+      {
+        "text": "The Treasurer’s jewel",
+        "correct": false
+      }
+    ],
+    "explanation": "That closing line from episode 5 captures the Steward’s lesson: faithful service in small things prepares a Brother for greater trust."
+  },
+  {
+    "officer": "Junior Steward",
+    "type": "single_choice",
+    "question": "The Junior Steward is often:",
+    "answers": [
+      {
+        "text": "The last office a Past Master holds",
+        "correct": false
+      },
+      {
+        "text": "The first appointed station a Brother may hold in the Lodge",
+        "correct": true
+      },
+      {
+        "text": "An office that only Fellowcrafts may occupy",
+        "correct": false
+      },
+      {
+        "text": "Responsible for Grand Lodge annual returns",
+        "correct": false
+      }
+    ],
+    "explanation": "It may look minor, but experienced Masons treat it as an important training ground in service, humility, discipline, and brotherly love."
+  },
+  {
+    "officer": "Junior Steward",
+    "type": "single_choice",
+    "question": "The Junior Steward works especially closely with:",
+    "answers": [
+      {
+        "text": "The Grand Secretary",
+        "correct": false
+      },
+      {
+        "text": "The Senior Steward",
+        "correct": true
+      },
+      {
+        "text": "The Audit Committee only",
+        "correct": false
+      },
+      {
+        "text": "The Tyler, and no one else",
+        "correct": false
+      }
+    ],
+    "explanation": "Learning to work effectively with others — cooperation, teamwork, reliability — is one of the most valuable lessons of the office."
+  },
+  {
+    "officer": "Junior Steward",
+    "type": "multi_choice",
+    "question": "Which statements reflect the Junior Steward guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "No man is fit to lead who has not first learned to serve",
+        "correct": true
+      },
+      {
+        "text": "No office is small when performed faithfully",
+        "correct": true
+      },
+      {
+        "text": "The Junior Steward should wait to be told everything before acting",
+        "correct": false
+      },
+      {
+        "text": "Hospitality is one of the oldest and noblest traditions of Freemasonry",
+        "correct": true
+      }
+    ],
+    "explanation": "The best future officers are those who first became excellent Stewards. Look for opportunities to help rather than waiting for every instruction."
+  },
+  {
+    "officer": "Junior Steward",
+    "type": "single_choice",
+    "question": "“The strength of a Lodge is built not only by its leaders, but by…”",
+    "answers": [
+      {
+        "text": "Expensive regalia",
+        "correct": false
+      },
+      {
+        "text": "Faithful brethren who willingly serve wherever they are placed",
+        "correct": true
+      },
+      {
+        "text": "Shorter meetings alone",
+        "correct": false
+      },
+      {
+        "text": "Having as few appointed officers as possible",
+        "correct": false
+      }
+    ],
+    "explanation": "That is the closing reflection of episode 6."
+  },
+  {
+    "officer": "Director of Ceremonies",
+    "type": "single_choice",
+    "question": "How does the guide situate the Director of Ceremonies among the Lodge officers?",
+    "answers": [
+      {
+        "text": "He is always one of the three principal officers",
+        "correct": false
+      },
+      {
+        "text": "He is not always among the principal officers, but he is vital to the dignity, order, and beauty of proceedings",
+        "correct": true
+      },
+      {
+        "text": "He replaces the Worshipful Master at every meeting",
+        "correct": false
+      },
+      {
+        "text": "He is stationed outside the Lodge as the outer guard",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 11 stresses the importance of the office even when it is not counted among the principal chairs."
+  },
+  {
+    "officer": "Director of Ceremonies",
+    "type": "multi_choice",
+    "question": "Which are duties of the Director of Ceremonies? Select all that apply.",
+    "answers": [
+      {
+        "text": "Escort candidates and visitors, and coordinate processions",
+        "correct": true
+      },
+      {
+        "text": "Arrive early, review the agenda, and check ceremonial materials",
+        "correct": true
+      },
+      {
+        "text": "Issue demits and keep the Lodge seal",
+        "correct": false
+      },
+      {
+        "text": "Support the Worshipful Master and help see that protocol is observed",
+        "correct": true
+      }
+    ],
+    "explanation": "He is a guide of candidates, a coordinator of ceremonial movements, and an assistant to the Master. Demits and the seal are the Secretary’s responsibility."
+  },
+  {
+    "officer": "Director of Ceremonies",
+    "type": "single_choice",
+    "question": "What does the guide say candidates are most likely to remember about a ceremony?",
+    "answers": [
+      {
+        "text": "Every word that was spoken",
+        "correct": false
+      },
+      {
+        "text": "The dignity, order, and professionalism with which it was conducted",
+        "correct": true
+      },
+      {
+        "text": "The cost of the festive board",
+        "correct": false
+      },
+      {
+        "text": "The name of every officer jewel",
+        "correct": false
+      }
+    ],
+    "explanation": "Candidates may forget many words, but they will long remember how the work was presented. A faithful Director of Ceremonies helps turn a meeting into a lasting impression."
+  },
+  {
+    "officer": "Director of Ceremonies",
+    "type": "single_choice",
+    "question": "While not a presiding officer, the Director of Ceremonies exercises leadership primarily by:",
+    "answers": [
+      {
+        "text": "Overruling the Worshipful Master",
+        "correct": false
+      },
+      {
+        "text": "Faithful service, a good example, dependability, and support for fellow officers",
+        "correct": true
+      },
+      {
+        "text": "Taking charge of Lodge finances",
+        "correct": false
+      },
+      {
+        "text": "Speaking more than any other officer",
+        "correct": false
+      }
+    ],
+    "explanation": "“True leadership begins with service.” Many outstanding Lodge leaders first developed their qualities in this office."
+  },
+  {
+    "officer": "Inner Guard",
+    "type": "single_choice",
+    "question": "In many lodges in New Brunswick, the Inner Guard is:",
+    "answers": [
+      {
+        "text": "A position reserved only for Past Masters",
+        "correct": false
+      },
+      {
+        "text": "The starting point of the progressive line for a Mason who hopes one day to become Master",
+        "correct": true
+      },
+      {
+        "text": "The officer who sits in the East",
+        "correct": false
+      },
+      {
+        "text": "An optional office with no security role",
+        "correct": false
+      }
+    ],
+    "explanation": "Episode 9 calls the Inner Guard the first line of internal security and, in many New Brunswick lodges, the first step on “the ladder” toward the East."
+  },
+  {
+    "officer": "Inner Guard",
+    "type": "single_choice",
+    "question": "Where is the Inner Guard typically stationed?",
+    "answers": [
+      {
+        "text": "Outside the building, at the street",
+        "correct": false
+      },
+      {
+        "text": "Immediately inside the entrance door, usually near the West",
+        "correct": true
+      },
+      {
+        "text": "In the East, at the Master’s right hand",
+        "correct": false
+      },
+      {
+        "text": "At the festive board only",
+        "correct": false
+      }
+    ],
+    "explanation": "That threshold position lets him control access, respond to activity at the door, and remain attentive to the Master."
+  },
+  {
+    "officer": "Inner Guard",
+    "type": "single_choice",
+    "question": "What is the jewel of the Inner Guard?",
+    "answers": [
+      {
+        "text": "The quill",
+        "correct": false
+      },
+      {
+        "text": "The key",
+        "correct": false
+      },
+      {
+        "text": "Two crossed swords",
+        "correct": true
+      },
+      {
+        "text": "The gavel and the square",
+        "correct": false
+      }
+    ],
+    "explanation": "The crossed swords symbolize protection of the Lodge and the duty to be strict and impartial when enforcing security."
+  },
+  {
+    "officer": "Inner Guard",
+    "type": "multi_choice",
+    "question": "Which are key responsibilities of the Inner Guard? Select all that apply.",
+    "answers": [
+      {
+        "text": "Permit none to enter or retire, while Lodge is open, except by the Master’s permission or order",
+        "correct": true
+      },
+      {
+        "text": "Serve as official messenger between the Tyler and the Lodge",
+        "correct": true
+      },
+      {
+        "text": "Leave the door whenever the meeting grows long, without being relieved",
+        "correct": false
+      },
+      {
+        "text": "Confirm that those seeking entry are properly clothed and qualified",
+        "correct": true
+      }
+    ],
+    "explanation": "He remains at his station unless the Master directs him to leave and a qualified Brother relieves him."
+  },
+  {
+    "officer": "Inner Guard",
+    "type": "single_choice",
+    "question": "Who may hold the office of Inner Guard, according to the guide?",
+    "answers": [
+      {
+        "text": "Entered Apprentices, if they are punctual",
+        "correct": false
+      },
+      {
+        "text": "Fellowcrafts who have learned the floor work",
+        "correct": false
+      },
+      {
+        "text": "A Master Mason in good standing, with dues paid and a clear record",
+        "correct": true
+      },
+      {
+        "text": "Any visitor from another lodge",
+        "correct": false
+      }
+    ],
+    "explanation": "Entered Apprentices and Fellowcrafts cannot hold office. Regular attendance is also expected."
+  },
+  {
+    "officer": "Tyler",
+    "type": "single_choice",
+    "question": "Why do some people underestimate the Tyler’s office?",
+    "answers": [
+      {
+        "text": "Because the Tyler has no sword",
+        "correct": false
+      },
+      {
+        "text": "Because he is stationed outside the Lodge room",
+        "correct": true
+      },
+      {
+        "text": "Because the office is a modern invention",
+        "correct": false
+      },
+      {
+        "text": "Because he never meets visitors",
+        "correct": false
+      }
+    ],
+    "explanation": "The guide counters that the Tyler occupies one of the most ancient, honorable, and indispensable stations in Freemasonry."
+  },
+  {
+    "officer": "Tyler",
+    "type": "multi_choice",
+    "question": "Which are duties or expectations of the Tyler in the guide? Select all that apply.",
+    "answers": [
+      {
+        "text": "Guard against improper intrusion and admit only qualified brethren",
+        "correct": true
+      },
+      {
+        "text": "Arrive early, prepare the Lodge room, and remain at the post unless properly relieved",
+        "correct": true
+      },
+      {
+        "text": "Keep the Lodge’s membership registry and annual returns",
+        "correct": false
+      },
+      {
+        "text": "Greet brethren and visitors with courtesy, exercising firmness without discourtesy",
+        "correct": true
+      }
+    ],
+    "explanation": "The Tyler is often the first Brother a visitor meets, so hospitality and dignity matter as much as vigilance. Membership records and returns are the Secretary’s work."
+  },
+  {
+    "officer": "Tyler",
+    "type": "single_choice",
+    "question": "The drawn sword traditionally associated with the Tyler is a reminder that:",
+    "answers": [
+      {
+        "text": "The Tyler may vote twice",
+        "correct": false
+      },
+      {
+        "text": "Eternal vigilance is the price of security",
+        "correct": true
+      },
+      {
+        "text": "Refreshment has begun",
+        "correct": false
+      },
+      {
+        "text": "Only Past Masters may sit outside the door",
+        "correct": false
+      }
+    ],
+    "explanation": "The sword symbolizes protection of the Craft, defense of truth and virtue, and readiness to fulfill duty. It also teaches every Mason to guard the portals of his own heart."
+  },
+  {
+    "officer": "Tyler",
+    "type": "single_choice",
+    "question": "The guide’s counsel to a would-be Tyler is to be:",
+    "answers": [
+      {
+        "text": "Watchful without being suspicious, firm without being harsh, and courteous without compromising duty",
+        "correct": true
+      },
+      {
+        "text": "As inconspicuous as possible, even if visitors go ungreeted",
+        "correct": false
+      },
+      {
+        "text": "Strictly silent and never helpful to the other officers",
+        "correct": false
+      },
+      {
+        "text": "Free to leave the door whenever conversation inside sounds interesting",
+        "correct": false
+      }
+    ],
+    "explanation": "While the Tyler stands outside the room, he stands among the first guardians of the Lodge’s peace, harmony, and security. “A vigilant Tyler protects not merely the entrance of the Lodge, but the honor of the Craft itself.”"
+  }
+]

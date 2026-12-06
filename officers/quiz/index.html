@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c2340">
+  <meta name="description" content="A short quiz on the officer duties of Woodstock Masonic Lodge No. 11.">
+  <title>Officer quiz · Woodstock Lodge 11</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../">
+        <span class="brand-badge" aria-hidden="true">11</span>
+        <span class="brand-text">
+          <span class="brand-name">Woodstock Lodge 11</span>
+          <span class="brand-place">Woodstock, New Brunswick</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../../">Home</a>
+        <a href="../">Officers</a>
+        <a href="./" aria-current="page">Quiz</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1 id="quiz-title" tabindex="-1">Officer quiz</h1>
+    <hr class="rule">
+    <p id="quiz-intro">Pick all officers or one office. A round is up to 10 questions, shown one at a time, with the answers shuffled. Your best score stays on this phone. Nothing is sent to a server.</p>
+    <noscript>
+      <p>Turn on JavaScript to take the quiz. You can still read each officer's reference:</p>
+      <ul class="noscript-list">
+      <li><a href="../worshipful-master/">Worshipful Master</a></li>
+      <li><a href="../senior-warden/">Senior Warden</a></li>
+      <li><a href="../junior-warden/">Junior Warden</a></li>
+      <li><a href="../treasurer/">Treasurer</a></li>
+      <li><a href="../secretary/">Secretary</a></li>
+      <li><a href="../chaplain/">Chaplain</a></li>
+      <li><a href="../senior-deacon/">Senior Deacon</a></li>
+      <li><a href="../junior-deacon/">Junior Deacon</a></li>
+      <li><a href="../senior-steward/">Senior Steward</a></li>
+      <li><a href="../junior-steward/">Junior Steward</a></li>
+      <li><a href="../director-of-ceremonies/">Director of Ceremonies</a></li>
+      <li><a href="../inner-guard/">Inner Guard</a></li>
+      <li><a href="../tyler/">Tyler</a></li>
+      </ul>
+    </noscript>
+    <p id="load-error" class="form-error" role="alert" hidden></p>
+    <section id="setup">
+      <form id="setup-form">
+        <fieldset>
+          <legend>Choose a quiz</legend>
+          <div id="officer-choices" class="choice-stack"></div>
+        </fieldset>
+        <div class="start-bar">
+          <div class="wrap">
+            <p id="setup-best" class="source"></p>
+            <button class="button" id="start" type="submit" disabled>Start quiz</button>
+          </div>
+        </div>
+      </form>
+    </section>
+    <section id="play" hidden>
+      <p id="progress" class="progress-label"></p>
+      <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
+      <p id="q-officer" class="kicker q-officer"></p>
+      <h2 id="q-text" tabindex="-1"></h2>
+      <p id="q-hint" class="hint"></p>
+      <form id="answer-form">
+        <div id="choices" class="choice-stack" role="group" aria-labelledby="q-text" aria-describedby="q-hint"></div>
+        <p id="need-answer" class="form-error" role="alert" hidden></p>
+        <div id="feedback" class="feedback" tabindex="-1" role="region" aria-label="Result" hidden>
+          <p id="verdict" class="verdict"></p>
+          <p id="explanation" class="explanation"></p>
+          <p><a id="ref-link" class="ref-link" href="../"></a></p>
+        </div>
+        <div class="actions">
+          <button class="button" id="submit" type="submit">Submit</button>
+          <button class="button" id="next" type="button" hidden>Next</button>
+        </div>
+      </form>
+    </section>
+    <section id="done" hidden>
+      <p id="done-kicker" class="kicker"></p>
+      <h2 id="done-heading" class="score-figure" tabindex="-1"><span id="score-main"></span><span class="suffix">correct</span></h2>
+      <p id="best-line"></p>
+      <div class="actions">
+        <button class="button" id="again" type="button">Play again</button>
+        <button class="button secondary" id="change" type="button">Choose another quiz</button>
+      </div>
+      <p><a class="ref-link" href="../">Back to officers</a></p>
+    </section>
+    <script src="quiz.js" defer></script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Woodstock Masonic Lodge No. 11 · Woodstock, New Brunswick</p>
+      <p>Officer duties, history, and practical tips.</p>
+    </div>
+  </footer>
+</body>
+</html>
