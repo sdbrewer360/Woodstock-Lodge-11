@@ -1,0 +1,626 @@
+[
+  {
+    "tool": "Twenty-Four-Inch Gauge",
+    "slug": "24-inch-gauge",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "Operatively, what is the Twenty-Four-Inch Gauge?",
+    "answers": [
+      {
+        "text": "A weight hung from a cord to test whether walls are upright",
+        "correct": false
+      },
+      {
+        "text": "A mallet used to break off the rough corners of stone",
+        "correct": false
+      },
+      {
+        "text": "A blade used to spread mortar between courses of stone",
+        "correct": false
+      },
+      {
+        "text": "A two-foot measuring rule used to measure and lay out work",
+        "correct": true
+      }
+    ],
+    "explanation": "The episode 1 paper explains that, operatively, the gauge is a simple two-foot measuring rule used to measure and lay out work; Freemasonry then gives it the greater purpose of measuring our time."
+  },
+  {
+    "tool": "Twenty-Four-Inch Gauge",
+    "slug": "24-inch-gauge",
+    "degree": "Entered Apprentice",
+    "type": "multi_choice",
+    "question": "According to the traditional division, into which three equal portions are the twenty-four hours divided? Select all that apply.",
+    "answers": [
+      {
+        "text": "Eight hours for the service of God and a distressed worthy Brother",
+        "correct": true
+      },
+      {
+        "text": "Eight hours for our usual vocation",
+        "correct": true
+      },
+      {
+        "text": "Eight hours for refreshment and sleep",
+        "correct": true
+      },
+      {
+        "text": "Eight hours for the study of Masonic ritual, lectures and Lodge education",
+        "correct": false
+      }
+    ],
+    "explanation": "The gauge's twenty-four divisions stand for the twenty-four hours of the day, traditionally divided into three equal parts: service of God and a distressed worthy Brother, our usual vocation, and refreshment and sleep."
+  },
+  {
+    "tool": "Twenty-Four-Inch Gauge",
+    "slug": "24-inch-gauge",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "What does the lesson of the Twenty-Four-Inch Gauge say about rest?",
+    "answers": [
+      {
+        "text": "Rest matters less than service to others",
+        "correct": false
+      },
+      {
+        "text": "Rest is a necessary part of productive living",
+        "correct": true
+      },
+      {
+        "text": "Rest is time that could be used for Lodge work",
+        "correct": false
+      },
+      {
+        "text": "Rest should be earned through extra labour",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the gauge recognizes that rest is part of productive living, and that a man who never takes time to rest eventually becomes less effective at everything else he does."
+  },
+  {
+    "tool": "Twenty-Four-Inch Gauge",
+    "slug": "24-inch-gauge",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "Which statement better captures the gauge's lesson about saying \"I don't have time\"?",
+    "answers": [
+      {
+        "text": "The hours of the day are fixed, so how they are used matters little",
+        "correct": false
+      },
+      {
+        "text": "Time spent with family is time taken from duty",
+        "correct": false
+      },
+      {
+        "text": "Often the more honest statement is \"I haven't made time\"",
+        "correct": true
+      },
+      {
+        "text": "We have no real control over how our day is spent",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper points out the difference between \"I don't have time\" and \"I haven't made time\": we may not control everything that happens, but we do have some control over what we give our attention to."
+  },
+  {
+    "tool": "Common Gavel",
+    "slug": "common-gavel",
+    "degree": "Entered Apprentice",
+    "type": "multi_choice",
+    "question": "Which of these are listed in the Common Gavel paper as vices or superfluities a Mason might work to remove? Select all that apply.",
+    "answers": [
+      {
+        "text": "Uncontrolled anger and temper",
+        "correct": true
+      },
+      {
+        "text": "Difficulty admitting when we are wrong",
+        "correct": true
+      },
+      {
+        "text": "Eagerness to learn the history of Freemasonry",
+        "correct": false
+      },
+      {
+        "text": "Dishonesty in dealings with others",
+        "correct": true
+      }
+    ],
+    "explanation": "The paper lists dishonesty, uncontrolled anger and difficulty admitting when we are wrong among the vices and superfluities to remove. Curiosity about Masonic history is not on the list; the Gavel targets what is unnecessary, harmful or inconsistent with our principles."
+  },
+  {
+    "tool": "Common Gavel",
+    "slug": "common-gavel",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "Why does the paper say the Common Gavel is a tool, not a weapon?",
+    "answers": [
+      {
+        "text": "It is meant to improve ourselves, not reshape our Brothers",
+        "correct": true
+      },
+      {
+        "text": "It is used mainly by the Master to keep order in Lodge",
+        "correct": false
+      },
+      {
+        "text": "It is meant to strip away a Mason's own personality and opinions",
+        "correct": false
+      },
+      {
+        "text": "It is a symbol of authority over the other members",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the Gavel is placed in our own hands and its first purpose is to work upon ourselves, not to reshape our Brothers; Masonic self-improvement should be constructive rather than destructive."
+  },
+  {
+    "tool": "Common Gavel",
+    "slug": "common-gavel",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "What does the Rough Ashlar represent in the Common Gavel paper?",
+    "answers": [
+      {
+        "text": "The foundation stone laid at a Lodge dedication",
+        "correct": false
+      },
+      {
+        "text": "The individual Mason at the start of his Masonic journey",
+        "correct": true
+      },
+      {
+        "text": "A person who is worthless and beyond any hope of improvement",
+        "correct": false
+      },
+      {
+        "text": "The finished, polished stone that a Master Mason has become",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the Rough Ashlar represents the individual Mason at the beginning of his Masonic journey, not a worthless or defective person; it recognizes that every person has room for improvement."
+  },
+  {
+    "tool": "Common Gavel",
+    "slug": "common-gavel",
+    "degree": "Entered Apprentice",
+    "type": "single_choice",
+    "question": "Which phrase sums up the goal of the Common Gavel's \"Keep · Improve · Remove\" exercise?",
+    "answers": [
+      {
+        "text": "The goal is to correct other Brothers",
+        "correct": false
+      },
+      {
+        "text": "The goal is a public confession",
+        "correct": false
+      },
+      {
+        "text": "The goal is steady progress",
+        "correct": true
+      },
+      {
+        "text": "The goal is complete perfection",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the exercise is for personal reflection, not judgment or confession, and that \"The goal is not perfection. The goal is progress.\""
+  },
+  {
+    "tool": "Square",
+    "slug": "square",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "Operatively, what does a square help a builder do?",
+    "answers": [
+      {
+        "text": "Check whether a course of stone has been laid truly horizontal and level",
+        "correct": false
+      },
+      {
+        "text": "Check whether a wall or column is truly vertical and upright",
+        "correct": false
+      },
+      {
+        "text": "Measure out the twenty-four divisions of a day's work",
+        "correct": false
+      },
+      {
+        "text": "Test and establish a right angle, commonly a ninety-degree corner",
+        "correct": true
+      }
+    ],
+    "explanation": "The Square paper explains that an operative mason uses a square to test and establish a right angle, commonly a ninety-degree corner, so that stones and courses fit as intended."
+  },
+  {
+    "tool": "Square",
+    "slug": "square",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "What does it mean to \"square\" one's actions?",
+    "answers": [
+      {
+        "text": "To consider whether they are fair, honest and consistent with one's principles",
+        "correct": true
+      },
+      {
+        "text": "To make sure they follow whatever the majority of the group happens to be doing",
+        "correct": false
+      },
+      {
+        "text": "To keep them private and out of sight so that no one else can question them",
+        "correct": false
+      },
+      {
+        "text": "To judge them only by the results they achieve, whatever methods were used",
+        "correct": false
+      }
+    ],
+    "explanation": "To \"square\" one's actions is to consider whether those actions are fair, honest and consistent with one's principles, including everyday choices such as keeping a promise or admitting a mistake."
+  },
+  {
+    "tool": "Square",
+    "slug": "square",
+    "degree": "Fellowcraft",
+    "type": "multi_choice",
+    "question": "Which of these are among the Square paper's questions to ask before acting? Select all that apply.",
+    "answers": [
+      {
+        "text": "Can I avoid responsibility if this decision goes wrong?",
+        "correct": false
+      },
+      {
+        "text": "Is this decision honest, even if no one else will know about it?",
+        "correct": true
+      },
+      {
+        "text": "Would I consider this behaviour acceptable if it were directed toward me?",
+        "correct": true
+      },
+      {
+        "text": "Will this decision make me more popular with the other members of the Lodge?",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper's self-examination prompts include asking whether a decision is honest even if no one else will know, and whether we would find the behaviour acceptable if it were directed toward us. Popularity and avoiding responsibility are not among them."
+  },
+  {
+    "tool": "Square",
+    "slug": "square",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "According to the Square paper, how is trust built?",
+    "answers": [
+      {
+        "text": "Through holding a senior office in the Lodge for a term",
+        "correct": false
+      },
+      {
+        "text": "Through many years of membership and regular attendance",
+        "correct": false
+      },
+      {
+        "text": "Through repeated honest actions, kept up over time",
+        "correct": true
+      },
+      {
+        "text": "Through a single public promise made in Lodge",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says trust is built through repeated actions: people learn whether they can rely on us by seeing whether we keep commitments, speak honestly, protect confidences and take responsibility when we fall short."
+  },
+  {
+    "tool": "Level",
+    "slug": "level",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "Operatively, what does the Level check?",
+    "answers": [
+      {
+        "text": "Whether a wall or column is standing truly vertical and upright",
+        "correct": false
+      },
+      {
+        "text": "Whether two adjoining walls meet at an exact right-angle corner",
+        "correct": false
+      },
+      {
+        "text": "How much mortar is needed to fill the joints between the stones",
+        "correct": false
+      },
+      {
+        "text": "Whether a surface or course of stone is horizontal and true",
+        "correct": true
+      }
+    ],
+    "explanation": "The Level paper explains that, in operative masonry, the Level helped a builder determine whether a surface or course of stone was horizontal and true."
+  },
+  {
+    "tool": "Level",
+    "slug": "level",
+    "degree": "Fellowcraft",
+    "type": "multi_choice",
+    "question": "Which lessons does the Level paper list under its speculative meaning? Select all that apply.",
+    "answers": [
+      {
+        "text": "Equality and human dignity",
+        "correct": true
+      },
+      {
+        "text": "Humility in success",
+        "correct": true
+      },
+      {
+        "text": "Fairness and impartial judgment",
+        "correct": true
+      },
+      {
+        "text": "Advancement through the degrees of the Craft",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper lists equality and human dignity, fairness and impartial judgment, the proper use of time, humility, and brotherhood and mutual respect as the Level's speculative lessons. Keeping financial records is a duty of Lodge officers, not a lesson of the Level."
+  },
+  {
+    "tool": "Level",
+    "slug": "level",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "How does the Level paper explain equality?",
+    "answers": [
+      {
+        "text": "Everyone should receive the same wages for a day's labour",
+        "correct": false
+      },
+      {
+        "text": "Everyone deserves fairness and respect, whatever their station",
+        "correct": true
+      },
+      {
+        "text": "Everyone has the same abilities and responsibilities",
+        "correct": false
+      },
+      {
+        "text": "Everyone should hold a Lodge office in turn, regardless of skill",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says equality does not mean everyone has identical abilities, responsibilities or circumstances; it calls a Mason to approach others with fairness and respect, recognizing that status does not make one person more worthy than another."
+  },
+  {
+    "tool": "Level",
+    "slug": "level",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "What does the Level teach about worldly success?",
+    "answers": [
+      {
+        "text": "It entitles a Mason to lead without question",
+        "correct": false
+      },
+      {
+        "text": "It excuses a Mason from ordinary Lodge duties",
+        "correct": false
+      },
+      {
+        "text": "It does not place a Mason above other people",
+        "correct": true
+      },
+      {
+        "text": "It is the best measure of a Mason's character",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the Level reminds a Mason that worldly success does not place him above other people; titles, wealth, expertise or seniority may bring responsibilities but should not become grounds for pride or entitlement."
+  },
+  {
+    "tool": "Plumb",
+    "slug": "plumb",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "How does the operative Plumb establish a vertical reference line?",
+    "answers": [
+      {
+        "text": "A bubble in a sealed glass tube settles at the centre of a scale",
+        "correct": false
+      },
+      {
+        "text": "Two straight arms joined together at a right angle",
+        "correct": false
+      },
+      {
+        "text": "A marked measuring rule laid along the base of the wall",
+        "correct": false
+      },
+      {
+        "text": "A weight hangs freely from a cord under the pull of gravity",
+        "correct": true
+      }
+    ],
+    "explanation": "The Plumb paper explains that the Plumb consists of a weight suspended from a cord; when allowed to hang freely, the weight establishes a vertical reference line under the influence of gravity."
+  },
+  {
+    "tool": "Plumb",
+    "slug": "plumb",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "What is the central moral lesson of the Plumb?",
+    "answers": [
+      {
+        "text": "Uprightness of character",
+        "correct": true
+      },
+      {
+        "text": "Obedience to the authority of the Master",
+        "correct": false
+      },
+      {
+        "text": "Skill in the practical work of building",
+        "correct": false
+      },
+      {
+        "text": "Ambition to advance quickly in office",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper states that the central moral lesson of the Plumb is uprightness: conducting oneself with honesty, fairness, integrity and respect, consistently in private belief and public action."
+  },
+  {
+    "tool": "Plumb",
+    "slug": "plumb",
+    "degree": "Fellowcraft",
+    "type": "multi_choice",
+    "question": "Which of these does the Plumb paper say uprightness requires or encourages? Select all that apply.",
+    "answers": [
+      {
+        "text": "Concealing faults so that others keep their confidence in us",
+        "correct": false
+      },
+      {
+        "text": "Consistency between one's private beliefs and public actions",
+        "correct": true
+      },
+      {
+        "text": "Acknowledging a mistake and working to repair the harm",
+        "correct": true
+      },
+      {
+        "text": "Appearing respectable in public, whatever one does in private",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says uprightness is not merely appearing respectable in public; it requires consistency between private beliefs and public actions. It also says acknowledging a mistake and working to repair the harm are themselves expressions of uprightness."
+  },
+  {
+    "tool": "Plumb",
+    "slug": "plumb",
+    "degree": "Fellowcraft",
+    "type": "single_choice",
+    "question": "With which passage from the Great Light does the Plumb paper say some Canadian Masonic workings connect the Plumb?",
+    "answers": [
+      {
+        "text": "Genesis 28, where Jacob dreams of a ladder reaching up to heaven",
+        "correct": false
+      },
+      {
+        "text": "1 Kings 7, where the two pillars of the Temple are cast in brass",
+        "correct": false
+      },
+      {
+        "text": "Amos, chapter 7, verses 7 and 8, where a plumb-line tests a wall",
+        "correct": true
+      },
+      {
+        "text": "Psalm 133, where brethren are said to dwell together in unity",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper notes that in some Canadian Masonic workings the Plumb is connected with Amos 7:7–8, in which a plumb-line is used as an instrument of examination to determine whether a wall meets the required standard."
+  },
+  {
+    "tool": "Trowel",
+    "slug": "trowel",
+    "degree": "Master Mason",
+    "type": "single_choice",
+    "question": "Operatively, what is the Trowel used for?",
+    "answers": [
+      {
+        "text": "To knock off the rough corners of an unfinished block of stone",
+        "correct": false
+      },
+      {
+        "text": "To test whether a course of stone has been laid level and true",
+        "correct": false
+      },
+      {
+        "text": "To measure and lay out the work before cutting begins",
+        "correct": false
+      },
+      {
+        "text": "To spread mortar between stones, joining them together",
+        "correct": true
+      }
+    ],
+    "explanation": "The Trowel paper explains that, operatively, the Trowel is used to apply and spread mortar between bricks or stones, binding them together and contributing to the strength of the completed structure."
+  },
+  {
+    "tool": "Trowel",
+    "slug": "trowel",
+    "degree": "Master Mason",
+    "type": "single_choice",
+    "question": "Which of the three main principles of Freemasonry is most directly represented by the Trowel?",
+    "answers": [
+      {
+        "text": "Brotherly Love",
+        "correct": true
+      },
+      {
+        "text": "Relief of the distressed",
+        "correct": false
+      },
+      {
+        "text": "Truth in all dealings",
+        "correct": false
+      },
+      {
+        "text": "Fortitude in adversity",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says the Trowel's symbolism is closely connected to Brotherly Love, Relief and Truth, and that Brotherly Love is the principle most directly represented by the Trowel."
+  },
+  {
+    "tool": "Trowel",
+    "slug": "trowel",
+    "degree": "Master Mason",
+    "type": "multi_choice",
+    "question": "Which of these does the Trowel paper list as a Master Mason's responsibilities within the Lodge? Select all that apply.",
+    "answers": [
+      {
+        "text": "Keep newer members from taking part in Lodge work until they are experienced",
+        "correct": false
+      },
+      {
+        "text": "Welcome new members and help them feel included",
+        "correct": true
+      },
+      {
+        "text": "Encourage newer Masons in their learning and development",
+        "correct": true
+      },
+      {
+        "text": "Leave Lodge harmony entirely to the officers",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper lists welcoming new members, supporting officers, respecting senior members, encouraging newer Masons, and approaching disagreements with patience. It says maintaining a successful Lodge is a shared commitment, not the officers' alone."
+  },
+  {
+    "tool": "Trowel",
+    "slug": "trowel",
+    "degree": "Master Mason",
+    "type": "single_choice",
+    "question": "According to the Trowel paper, how should differences between Masons be approached?",
+    "answers": [
+      {
+        "text": "By letting the most senior member decide each one",
+        "correct": false
+      },
+      {
+        "text": "By expecting newer members to adopt older views",
+        "correct": false
+      },
+      {
+        "text": "With fairness and respect, as chances to learn",
+        "correct": true
+      },
+      {
+        "text": "By avoiding any topic on which members disagree",
+        "correct": false
+      }
+    ],
+    "explanation": "The paper says unity does not require everyone to agree on everything and differences should be approached with fairness and respect; differences in age, experience and perspective are opportunities for learning rather than sources of division."
+  }
+]

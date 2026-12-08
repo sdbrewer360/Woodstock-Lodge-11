@@ -1,7 +1,10 @@
-/* Officer quiz for Woodstock Lodge 11.
-   Questions live in ../quiz.json. Edit that file to add or change questions.
-   Officer names there must match the names in OFFICERS below.
-   Nothing is sent to a server. Best scores stay in localStorage on this phone. */
+/* Quiz for Woodstock Lodge 11.
+   Questions live in ../quiz.json. Nothing is sent to a server.
+   Officers is the default: the JSON field is "officer", the query is ?officer=,
+   and the best-score key is woodstock-lodge-11-quiz-best.
+   Another section can set window.LODGE_QUIZ before this file loads, for example
+   { itemKey: "tool", param: "tool", storageKey: "...", allLabel: "All tools",
+     catalogFromJson: true }. Officer names must still match OFFICERS below. */
 (function () {
   "use strict";
 
@@ -21,8 +24,16 @@
     { name: "Tyler", slug: "tyler" }
   ];
 
+  var cfg = window.LODGE_QUIZ || {};
+  var ITEM_KEY = cfg.itemKey || "officer";
+  var PARAM = cfg.param || "officer";
+  var STORAGE_KEY = cfg.storageKey || "woodstock-lodge-11-quiz-best";
+  var ALL_LABEL = cfg.allLabel || "All officers";
+  var UNKNOWN_MSG = cfg.unknownMessage || "No quiz matches that link. Choose an office below.";
+  var catalogFromJson = !!cfg.catalogFromJson;
+  var catalog = OFFICERS.slice();
+
   var ROUND_SIZE = 10;
-  var STORAGE_KEY = "woodstock-lodge-11-quiz-best";
   var BASE_TITLE = document.title;
 
   var questions = [];
@@ -37,7 +48,7 @@
   var play = document.getElementById("play");
   var done = document.getElementById("done");
   var setupForm = document.getElementById("setup-form");
-  var choiceHost = document.getElementById("officer-choices");
+  var choiceHost = document.getElementById("quiz-choices") || document.getElementById("officer-choices");
   var setupBest = document.getElementById("setup-best");
   var loadError = document.getElementById("load-error");
   var startBtn = document.getElementById("start");
@@ -63,15 +74,15 @@
   var changeBtn = document.getElementById("change");
 
   function bySlug(slug) {
-    for (var i = 0; i < OFFICERS.length; i++) {
-      if (OFFICERS[i].slug === slug) return OFFICERS[i];
+    for (var i = 0; i < catalog.length; i++) {
+      if (catalog[i].slug === slug) return catalog[i];
     }
     return null;
   }
 
   function slugFor(name) {
-    for (var i = 0; i < OFFICERS.length; i++) {
-      if (OFFICERS[i].name === name) return OFFICERS[i].slug;
+    for (var i = 0; i < catalog.length; i++) {
+      if (catalog[i].name === name) return catalog[i].slug;
     }
     return String(name || "")
       .toLowerCase()
@@ -127,9 +138,23 @@
   }
 
   function scopeLabel(scopeKey) {
-    if (scopeKey === "all") return "All officers";
-    var officer = bySlug(scopeKey);
-    return officer ? officer.name : "All officers";
+    if (scopeKey === "all") return ALL_LABEL;
+    var item = bySlug(scopeKey);
+    return item ? item.name : ALL_LABEL;
+  }
+
+  function catalogFrom(data) {
+    var seen = {};
+    var list = [];
+    data.forEach(function (q) {
+      var name = q[ITEM_KEY];
+      if (!name) return;
+      var slug = q.slug || String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      if (seen[slug]) return;
+      seen[slug] = true;
+      list.push({ name: name, slug: slug });
+    });
+    return list;
   }
 
   function showSetupBest() {
@@ -151,16 +176,16 @@
   function buildPicker() {
     var requested = "";
     try {
-      requested = (new URLSearchParams(window.location.search).get("officer") || "").trim().toLowerCase();
+      requested = (new URLSearchParams(window.location.search).get(PARAM) || "").trim().toLowerCase();
     } catch (err) {
       requested = "";
     }
 
-    var options = [{ name: "All officers", slug: "all" }].concat(OFFICERS);
+    var options = [{ name: ALL_LABEL, slug: "all" }].concat(catalog);
     var known = requested === "" || requested === "all" || bySlug(requested);
     if (requested && !known) {
       loadError.hidden = false;
-      loadError.textContent = "No quiz matches that link. Choose an office below.";
+      loadError.textContent = UNKNOWN_MSG;
     }
 
     options.forEach(function (option) {
@@ -207,8 +232,8 @@
   function writeScopeToUrl(scopeKey) {
     try {
       var url = new URL(window.location.href);
-      if (scopeKey === "all") url.searchParams.delete("officer");
-      else url.searchParams.set("officer", scopeKey);
+      if (scopeKey === "all") url.searchParams.delete(PARAM);
+      else url.searchParams.set(PARAM, scopeKey);
       history.replaceState(null, "", url);
     } catch (err) {
       /* Leave the address alone if the browser refuses. */
@@ -225,10 +250,11 @@
 
   function poolFor(scopeKey) {
     if (scopeKey === "all") return questions.slice();
-    var officer = bySlug(scopeKey);
-    if (!officer) return [];
+    var item = bySlug(scopeKey);
+    if (!item) return [];
     return questions.filter(function (q) {
-      return q.officer === officer.name;
+      if (q.slug && item.slug) return q.slug === item.slug;
+      return q[ITEM_KEY] === item.name;
     });
   }
 
@@ -243,7 +269,8 @@
     scope = scopeKey;
     round = shuffle(pool).slice(0, Math.min(ROUND_SIZE, pool.length)).map(function (q) {
       return {
-        officer: q.officer,
+        name: q[ITEM_KEY],
+        slug: q.slug || slugFor(q[ITEM_KEY]),
         type: q.type,
         question: q.question,
         explanation: q.explanation,
@@ -263,7 +290,7 @@
     var q = round[index];
     progress.textContent = "Question " + (index + 1) + " of " + round.length;
     barFill.style.width = ((index + 1) / round.length) * 100 + "%";
-    qOfficer.textContent = q.officer;
+    qOfficer.textContent = q.name;
     qText.textContent = q.question;
     qHint.textContent = q.type === "multi_choice" ? "Select all that apply." : "Choose one answer.";
     choices.setAttribute("role", q.type === "multi_choice" ? "group" : "radiogroup");
@@ -345,11 +372,11 @@
     explanation.textContent = q.explanation;
     feedback.classList.toggle("is-right", right);
     feedback.classList.toggle("is-wrong", !right);
-    var slug = slugFor(q.officer);
+    var slug = q.slug || slugFor(q.name);
     if (slug) {
       refLink.hidden = false;
       refLink.href = "../" + slug + "/";
-      refLink.textContent = "Read the " + q.officer + " reference";
+      refLink.textContent = "Read the " + q.name + " reference";
     } else {
       refLink.hidden = true;
     }
@@ -407,7 +434,7 @@
     if (heading) heading.focus();
   });
 
-  buildPicker();
+  if (!catalogFromJson) buildPicker();
 
   var dataUrl = new URL("../quiz.json", window.location.href);
   fetch(dataUrl)
@@ -418,6 +445,10 @@
     .then(function (data) {
       if (!Array.isArray(data) || !data.length) throw new Error("Question file is empty");
       questions = data;
+      if (catalogFromJson) {
+        catalog = catalogFrom(data);
+        buildPicker();
+      }
       startBtn.disabled = false;
     })
     .catch(function () {
